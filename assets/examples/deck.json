@@ -1,0 +1,45 @@
+{
+  "kind": "deck",
+  "variant": "grounded-daylight",
+  "title": "Ridge Relay art direction",
+  "slides": [
+    {
+      "layout": "cover",
+      "title": "Ridge Relay",
+      "subtitle": "An original action-comic visual direction",
+      "image": "ridge-relay.png",
+      "alt": "Original inked illustration of a mountain courier riding through a rocky tunnel"
+    },
+    {
+      "layout": "bullets",
+      "title": "Rendering rules",
+      "subtitle": "Keep the rider recognizable across every scene",
+      "points": [
+        "Weight the silhouette with dark ink",
+        "Build form with broad shadow planes",
+        "Reserve impact effects for the key action"
+      ]
+    },
+    {
+      "layout": "bars",
+      "title": "Illustrative shot allocation",
+      "subtitle": "Example design exercise, not measured performance",
+      "unit": "shots",
+      "data": [
+        {
+          "label": "Wide",
+          "value": 3
+        },
+        {
+          "label": "Medium",
+          "value": 2
+        },
+        {
+          "label": "Close",
+          "value": 1
+        }
+      ],
+      "source": "Illustrative production plan"
+    }
+  ]
+}

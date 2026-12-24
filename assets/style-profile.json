@@ -1,0 +1,23 @@
+{
+  "name": "American Action Comic",
+  "version": 2,
+  "rendering": "weighted irregular dark ink contours, angular interior details, credible anatomy, broad cel-shadow planes, matte material rendering",
+  "depth": "layered practical lighting, atmospheric background with lower contrast, bold purposeful foreshortening",
+  "palette_anchors_approximate": {
+    "ink": "#18191B",
+    "ambient": "#33383A",
+    "ground": "#D8A85B",
+    "hero": "#C86325",
+    "highlight": "#F4E4C0",
+    "secondary": "#355C78",
+    "impact": "#FFAF35"
+  },
+  "variants": {
+    "arena-noir": "deep slate background, warm grounded surfaces, hard overhead pool of light, controlled shadow, bold low camera",
+    "pulp-kinetic": "strong contrasting shape blocks, heavier ink, angular composition, one bright impact accent, irregular tapered motion lines",
+    "grounded-daylight": "warm/cool natural light, muted environment, clean strong silhouette, selective detail, minimal effects"
+  },
+  "negative": "no uniform vector strokes, generic anime face shorthand, shiny 3D plastic, photoreal pores, blanket glow, extra limbs, duplicated props, illegible action, watermark, timer, logos, embedded black bars",
+  "source_note": "Observable grammar from user-supplied 20.033 s sports montage; palette anchors are illustrative, not source color extraction.",
+  "source_fidelity": "For animation-like fidelity, favor restrained hatching, 2\u20134 broad cel planes, readable silhouettes and natural movement; avoid illustrated texture drift."
+}

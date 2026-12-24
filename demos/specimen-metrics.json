@@ -1,0 +1,28 @@
+{
+  "filename": "ridge-relay.png",
+  "crop_normalized": null,
+  "summary": {
+    "mean_luma": 0.33661,
+    "dark_fraction": 0.30795,
+    "bright_fraction": 0.03184,
+    "mean_saturation": 0.28804,
+    "warm_fraction": 0.2338,
+    "low_saturation_fraction": 0.28991,
+    "edge_proxy": 0.1618,
+    "luma_span": 0.65777
+  },
+  "frames": [
+    {
+      "seconds": 0,
+      "mean_luma": 0.33660912550381267,
+      "dark_fraction": 0.3079513888888889,
+      "bright_fraction": 0.03184027777777778,
+      "mean_saturation": 0.2880350258058014,
+      "warm_fraction": 0.23380208333333333,
+      "low_saturation_fraction": 0.28991319444444447,
+      "edge_proxy": 0.161795989537925,
+      "luma_span": 0.657774117647059
+    }
+  ],
+  "limitations": "Approximate RGB luma/edge/saturation proxies on resized active frames. Edge proxy is not ink quality; warm fraction is subject-dependent; not an aesthetic score or comparison of identity. Crop packaging explicitly."
+}

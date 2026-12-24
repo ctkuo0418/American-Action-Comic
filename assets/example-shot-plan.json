@@ -1,0 +1,11 @@
+{
+  "project":"Original courier escape",
+  "aspect_ratio":"16:9",
+  "variant":"arena-noir",
+  "continuity":"Original adult bike courier, rust jacket, graphite helmet, one unbranded blue bicycle; under an amber-lit railway bridge, light from upper left; motion left to right.",
+  "shots":[
+    {"id":"A01","duration":2.5,"subject":"Courier approaching a sharp corner","start":"enters frame left, upright","action":"pedals toward the turn","end":"leans slightly right at corner","camera":"wide ground-level slow tracking left to right","fx":"none"},
+    {"id":"A02","duration":2,"subject":"Courier and front wheel at corner","start":"front wheel pointed into turn","action":"leans and rolls across puddle","end":"clears corner and straightens bicycle","camera":"low wide tracking, wheel close to lens","fx":"two short tapered strokes and sparse water droplets"},
+    {"id":"A03","duration":2.5,"subject":"Courier exits along the bridge","start":"upright after turn","action":"rides away towards distant light","end":"small clear silhouette continues right","camera":"static wide perspective, settle","fx":"none"}
+  ]
+}

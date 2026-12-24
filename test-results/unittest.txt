@@ -1,0 +1,22 @@
+test_animatic (test_skill.SkillTests.test_animatic) ... ok
+test_app_script (test_skill.SkillTests.test_app_script) ... ok
+test_atlas (test_skill.SkillTests.test_atlas) ... ok
+test_bad_duration (test_skill.SkillTests.test_bad_duration) ... ok
+test_bad_image (test_skill.SkillTests.test_bad_image) ... ok
+test_data_validation (test_skill.SkillTests.test_data_validation) ... ok
+test_directions (test_skill.SkillTests.test_directions) ... ok
+test_escape (test_skill.SkillTests.test_escape) ... ok
+test_game (test_skill.SkillTests.test_game) ... ok
+test_game_valid_assets (test_skill.SkillTests.test_game_valid_assets) ... ok
+test_image (test_skill.SkillTests.test_image) ... ok
+test_layouts (test_skill.SkillTests.test_layouts) ... ok
+test_metrics (test_skill.SkillTests.test_metrics) ... ok
+test_pptx_export (test_skill.SkillTests.test_pptx_export) ... ok
+test_shots (test_skill.SkillTests.test_shots) ... ok
+test_taste_memory (test_skill.SkillTests.test_taste_memory) ... ok
+test_variants (test_skill.SkillTests.test_variants) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 4.975s
+
+OK

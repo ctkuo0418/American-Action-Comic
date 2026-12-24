@@ -1,0 +1,9 @@
+{
+  "pass": true,
+  "issues": [],
+  "kind": "infographic",
+  "slides": 0,
+  "images": 0,
+  "tabs": 0,
+  "note": "Static checks only; browser rendering/interactions not verified."
+}

@@ -1,0 +1,7 @@
+{
+  "prompt": "Original subject: Original mountain rescue climber in a muted rust jacket and slate helmet, carrying a coiled rope. Action: Leaping across a small rock gap, knees bent and reaching toward the landing ledge. Composition: Ground-level wide close shot, near boot and gloved hand foreshortened; far ledge clearly visible. Environment and light: Rocky ridge at dusk, misty distant cliffs, amber light from the left. weighted irregular dark ink contours, angular interior details, credible anatomy, broad cel-shadow planes, matte material rendering; layered practical lighting, atmospheric background with lower contrast, bold purposeful foreshortening; warm/cool natural light, muted environment, clean strong silhouette, selective detail, minimal effects. FX: A few fine directional dust strokes at takeoff only. Continuity: Original unbranded clothing; maintain realistic anatomy and one rope coil. Frame 16:9; no accidental bars or overlay text.",
+  "negative": "no uniform vector strokes, generic anime face shorthand, shiny 3D plastic, photoreal pores, blanket glow, extra limbs, duplicated props, illegible action, watermark, timer, logos, embedded black bars",
+  "variant": "grounded-daylight",
+  "aspect_ratio": "16:9",
+  "note": "Prompt only, not a generated image."
+}

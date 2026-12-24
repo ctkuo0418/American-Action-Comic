@@ -1,0 +1,45 @@
+{
+  "kind": "app",
+  "variant": "pulp-kinetic",
+  "title": "Ridge Relay",
+  "screens": [
+    {
+      "tab": "Route",
+      "title": "Choose a route",
+      "body": "Plan a fictional courier run.",
+      "items": [
+        {
+          "title": "Cliff path",
+          "body": "A short exposed trail above the valley.",
+          "image": "ridge-relay.png",
+          "alt": "Original inked illustration of a mountain courier riding through a rocky tunnel"
+        },
+        {
+          "title": "Tunnel",
+          "body": "A sheltered stretch through the mountain."
+        }
+      ]
+    },
+    {
+      "tab": "Gear",
+      "title": "Check gear",
+      "body": "Review the original rider's equipment.",
+      "items": [
+        {
+          "title": "Helmet",
+          "body": "Slate shell with a fixed silhouette."
+        },
+        {
+          "title": "Jacket",
+          "body": "Rust-orange fabric with reflective seam."
+        }
+      ]
+    },
+    {
+      "tab": "Log",
+      "title": "Field log",
+      "body": "No completed runs yet.",
+      "items": []
+    }
+  ]
+}

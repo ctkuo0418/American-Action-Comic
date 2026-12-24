@@ -1,0 +1,4 @@
+interface:
+  display_name: "American Action Comic"
+  short_description: "Comic design system for web, apps, art, motion and slides"
+  default_prompt: "Use $american-action-comic to create an original cross-media design in cinematic American action-comic style."

@@ -1,0 +1,38 @@
+{
+  "kind": "web",
+  "variant": "arena-noir",
+  "brand": "Ridge Relay",
+  "title": "Carry the signal",
+  "description": "An original action-comic project about a mountain courier taking supplies across a remote ridge.",
+  "cta": "Explore the story",
+  "sections": [
+    {
+      "title": "The crossing",
+      "items": [
+        {
+          "title": "The route",
+          "body": "Steep cliff trails and sheltered tunnels form a continuous route."
+        },
+        {
+          "title": "The rider",
+          "body": "A rust jacket, slate helmet and unbranded bicycle define the silhouette."
+        }
+      ]
+    },
+    {
+      "title": "Production",
+      "items": [
+        {
+          "title": "Key art",
+          "body": "Wide perspective and practical light establish the terrain."
+        },
+        {
+          "title": "Motion",
+          "body": "One readable action per shot preserves the sense of weight."
+        }
+      ]
+    }
+  ],
+  "image": "ridge-relay.png",
+  "alt": "Original inked illustration of a mountain courier riding through a rocky tunnel"
+}

@@ -1,0 +1,146 @@
+{
+  "project": "Ridge Relay",
+  "engine": "Godot",
+  "variant": "grounded-daylight",
+  "assets": [
+    {
+      "id": "rider",
+      "kind": "character",
+      "width": 1024,
+      "height": 1024,
+      "transparent": true,
+      "prompts": [
+        {
+          "name": "front",
+          "prompt": "Original character: Mountain courier with believable proportions. Original rust jacket, dark helmet, blue bike; matte inked contours and no branding. weighted irregular dark ink contours, angular interior details, credible anatomy, broad cel-shadow planes, matte material rendering. clean silhouette, natural shading and minimal effects. Size target 1024x1024; transparent isolated subject; readable shape at gameplay scale. For views use orthographic camera, for sprite states lock camera, size, alignment and pivot; these constraints override cinematic perspective. No environment or scene backdrop; continuity describes the subject, not surrounding scenery. Required view: front. Keep consistent proportions, colors and silhouette.",
+          "output_path": "assets/rider-01.png"
+        },
+        {
+          "name": "side",
+          "prompt": "Original character: Mountain courier with believable proportions. Original rust jacket, dark helmet, blue bike; matte inked contours and no branding. weighted irregular dark ink contours, angular interior details, credible anatomy, broad cel-shadow planes, matte material rendering. clean silhouette, natural shading and minimal effects. Size target 1024x1024; transparent isolated subject; readable shape at gameplay scale. For views use orthographic camera, for sprite states lock camera, size, alignment and pivot; these constraints override cinematic perspective. No environment or scene backdrop; continuity describes the subject, not surrounding scenery. Required view: side. Keep consistent proportions, colors and silhouette.",
+          "output_path": "assets/rider-02.png"
+        },
+        {
+          "name": "back",
+          "prompt": "Original character: Mountain courier with believable proportions. Original rust jacket, dark helmet, blue bike; matte inked contours and no branding. weighted irregular dark ink contours, angular interior details, credible anatomy, broad cel-shadow planes, matte material rendering. clean silhouette, natural shading and minimal effects. Size target 1024x1024; transparent isolated subject; readable shape at gameplay scale. For views use orthographic camera, for sprite states lock camera, size, alignment and pivot; these constraints override cinematic perspective. No environment or scene backdrop; continuity describes the subject, not surrounding scenery. Required view: back. Keep consistent proportions, colors and silhouette.",
+          "output_path": "assets/rider-03.png"
+        },
+        {
+          "name": "three-quarter",
+          "prompt": "Original character: Mountain courier with believable proportions. Original rust jacket, dark helmet, blue bike; matte inked contours and no branding. weighted irregular dark ink contours, angular interior details, credible anatomy, broad cel-shadow planes, matte material rendering. clean silhouette, natural shading and minimal effects. Size target 1024x1024; transparent isolated subject; readable shape at gameplay scale. For views use orthographic camera, for sprite states lock camera, size, alignment and pivot; these constraints override cinematic perspective. No environment or scene backdrop; continuity describes the subject, not surrounding scenery. Required view: three-quarter. Keep consistent proportions, colors and silhouette.",
+          "output_path": "assets/rider-04.png"
+        }
+      ],
+      "negative": "no uniform vector strokes, generic anime face shorthand, shiny 3D plastic, photoreal pores, blanket glow, extra limbs, duplicated props, illegible action, watermark, timer, logos, embedded black bars",
+      "output_paths": [
+        "assets/rider-01.png",
+        "assets/rider-02.png",
+        "assets/rider-03.png",
+        "assets/rider-04.png"
+      ],
+      "status": "planned_not_generated",
+      "pivot": "center",
+      "verify": [
+        "dimensions",
+        "alpha if required",
+        "silhouette at runtime scale",
+        "identity",
+        "license or origin"
+      ]
+    },
+    {
+      "id": "rider-sprite",
+      "kind": "sprite",
+      "width": 512,
+      "height": 512,
+      "transparent": true,
+      "prompts": [
+        {
+          "name": "idle",
+          "prompt": "Original sprite: Side-scrolling rider, locked 2D camera and consistent pivot. Original rust jacket, dark helmet, blue bike; matte inked contours and no branding. weighted irregular dark ink contours, angular interior details, credible anatomy, broad cel-shadow planes, matte material rendering. clean silhouette, natural shading and minimal effects. Size target 512x512; transparent isolated subject; readable shape at gameplay scale. For views use orthographic camera, for sprite states lock camera, size, alignment and pivot; these constraints override cinematic perspective. No environment or scene backdrop; continuity describes the subject, not surrounding scenery. Required state: idle. Keep consistent proportions, colors and silhouette.",
+          "output_path": "assets/rider-sprite-01.png"
+        },
+        {
+          "name": "pedal",
+          "prompt": "Original sprite: Side-scrolling rider, locked 2D camera and consistent pivot. Original rust jacket, dark helmet, blue bike; matte inked contours and no branding. weighted irregular dark ink contours, angular interior details, credible anatomy, broad cel-shadow planes, matte material rendering. clean silhouette, natural shading and minimal effects. Size target 512x512; transparent isolated subject; readable shape at gameplay scale. For views use orthographic camera, for sprite states lock camera, size, alignment and pivot; these constraints override cinematic perspective. No environment or scene backdrop; continuity describes the subject, not surrounding scenery. Required state: pedal. Keep consistent proportions, colors and silhouette.",
+          "output_path": "assets/rider-sprite-02.png"
+        },
+        {
+          "name": "brake",
+          "prompt": "Original sprite: Side-scrolling rider, locked 2D camera and consistent pivot. Original rust jacket, dark helmet, blue bike; matte inked contours and no branding. weighted irregular dark ink contours, angular interior details, credible anatomy, broad cel-shadow planes, matte material rendering. clean silhouette, natural shading and minimal effects. Size target 512x512; transparent isolated subject; readable shape at gameplay scale. For views use orthographic camera, for sprite states lock camera, size, alignment and pivot; these constraints override cinematic perspective. No environment or scene backdrop; continuity describes the subject, not surrounding scenery. Required state: brake. Keep consistent proportions, colors and silhouette.",
+          "output_path": "assets/rider-sprite-03.png"
+        }
+      ],
+      "negative": "no uniform vector strokes, generic anime face shorthand, shiny 3D plastic, photoreal pores, blanket glow, extra limbs, duplicated props, illegible action, watermark, timer, logos, embedded black bars",
+      "output_paths": [
+        "assets/rider-sprite-01.png",
+        "assets/rider-sprite-02.png",
+        "assets/rider-sprite-03.png"
+      ],
+      "status": "planned_not_generated",
+      "pivot": "bottom-center",
+      "verify": [
+        "dimensions",
+        "alpha if required",
+        "silhouette at runtime scale",
+        "identity",
+        "license or origin"
+      ]
+    },
+    {
+      "id": "tunnel",
+      "kind": "environment",
+      "width": 1920,
+      "height": 1080,
+      "transparent": false,
+      "prompts": [
+        {
+          "name": "main",
+          "prompt": "Original environment: Rock tunnel and mountain silhouettes designed as readable layers. Original rust jacket, dark helmet, blue bike; matte inked contours and no branding. weighted irregular dark ink contours, angular interior details, credible anatomy, broad cel-shadow planes, matte material rendering. warm/cool natural light, muted environment, clean strong silhouette, selective detail, minimal effects. Size target 1920x1080; complete composition; readable shape at gameplay scale.",
+          "output_path": "assets/tunnel.png"
+        }
+      ],
+      "negative": "no uniform vector strokes, generic anime face shorthand, shiny 3D plastic, photoreal pores, blanket glow, extra limbs, duplicated props, illegible action, watermark, timer, logos, embedded black bars",
+      "output_paths": [
+        "assets/tunnel.png"
+      ],
+      "status": "planned_not_generated",
+      "pivot": "center",
+      "verify": [
+        "dimensions",
+        "alpha if required",
+        "silhouette at runtime scale",
+        "identity",
+        "license or origin"
+      ]
+    },
+    {
+      "id": "helmet",
+      "kind": "icon",
+      "width": 256,
+      "height": 256,
+      "transparent": true,
+      "prompts": [
+        {
+          "name": "main",
+          "prompt": "Original icon: Original helmet inventory icon. Original rust jacket, dark helmet, blue bike; matte inked contours and no branding. weighted irregular dark ink contours, angular interior details, credible anatomy, broad cel-shadow planes, matte material rendering. clean silhouette, natural shading and minimal effects. Size target 256x256; transparent isolated subject; readable shape at gameplay scale. No environment or scene backdrop; continuity describes the subject, not surrounding scenery.",
+          "output_path": "assets/helmet.png"
+        }
+      ],
+      "negative": "no uniform vector strokes, generic anime face shorthand, shiny 3D plastic, photoreal pores, blanket glow, extra limbs, duplicated props, illegible action, watermark, timer, logos, embedded black bars",
+      "output_paths": [
+        "assets/helmet.png"
+      ],
+      "status": "planned_not_generated",
+      "pivot": "center",
+      "verify": [
+        "dimensions",
+        "alpha if required",
+        "silhouette at runtime scale",
+        "identity",
+        "license or origin"
+      ]
+    }
+  ],
+  "note": "Manifest and prompts only. Render approved originals using available image tools; validate each asset before importing. Sprite states require frame alignment, actual animation timing and engine integration."
+}

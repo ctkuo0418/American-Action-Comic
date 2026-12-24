@@ -1,0 +1,9 @@
+{
+  "pass": true,
+  "issues": [],
+  "kind": "app",
+  "slides": 0,
+  "images": 1,
+  "tabs": 3,
+  "note": "Static checks only; browser rendering/interactions not verified."
+}

@@ -1,0 +1,132 @@
+{
+  "crop_normalized": [
+    0.0,
+    0.342,
+    1.0,
+    0.316
+  ],
+  "summary": {
+    "mean_luma": 0.34218,
+    "dark_fraction": 0.40286,
+    "bright_fraction": 0.01561,
+    "mean_saturation": 0.33011,
+    "warm_fraction": 0.35647,
+    "low_saturation_fraction": 0.41334,
+    "edge_proxy": 0.04417,
+    "luma_span": 0.51068
+  },
+  "frames": [
+    {
+      "seconds": 1.002,
+      "mean_luma": 0.2158310832107843,
+      "dark_fraction": 0.5231944444444444,
+      "bright_fraction": 0.002170138888888889,
+      "mean_saturation": 0.15224796754053355,
+      "warm_fraction": 0.014878472222222222,
+      "low_saturation_fraction": 0.7421180555555555,
+      "edge_proxy": 0.02212728857890148,
+      "luma_span": 0.27624862745098044
+    },
+    {
+      "seconds": 3.005,
+      "mean_luma": 0.3231883056372549,
+      "dark_fraction": 0.43,
+      "bright_fraction": 0.003003472222222222,
+      "mean_saturation": 0.2666304977320287,
+      "warm_fraction": 0.27045138888888887,
+      "low_saturation_fraction": 0.5094270833333333,
+      "edge_proxy": 0.02925893635571055,
+      "luma_span": 0.6506439215686274
+    },
+    {
+      "seconds": 5.008,
+      "mean_luma": 0.6312939845179738,
+      "dark_fraction": 0.024965277777777777,
+      "bright_fraction": 0.02409722222222222,
+      "mean_saturation": 0.5868479377950852,
+      "warm_fraction": 0.9758680555555556,
+      "low_saturation_fraction": 0.004496527777777778,
+      "edge_proxy": 0.052571926765475153,
+      "luma_span": 0.3754078431372549
+    },
+    {
+      "seconds": 7.012,
+      "mean_luma": 0.3592785529956427,
+      "dark_fraction": 0.3403819444444444,
+      "bright_fraction": 0.01484375,
+      "mean_saturation": 0.38598413266269216,
+      "warm_fraction": 0.4388888888888889,
+      "low_saturation_fraction": 0.23883680555555556,
+      "edge_proxy": 0.037602441150828246,
+      "luma_span": 0.6459199999999999
+    },
+    {
+      "seconds": 9.015,
+      "mean_luma": 0.18894701100217864,
+      "dark_fraction": 0.71453125,
+      "bright_fraction": 0.004965277777777778,
+      "mean_saturation": 0.1751271291125256,
+      "warm_fraction": 0.021180555555555557,
+      "low_saturation_fraction": 0.7370138888888889,
+      "edge_proxy": 0.035762859633827374,
+      "luma_span": 0.3068133333333333
+    },
+    {
+      "seconds": 11.018,
+      "mean_luma": 0.3045080835511983,
+      "dark_fraction": 0.5253472222222222,
+      "bright_fraction": 0.015711805555555555,
+      "mean_saturation": 0.26753472792527183,
+      "warm_fraction": 0.2698263888888889,
+      "low_saturation_fraction": 0.5029513888888889,
+      "edge_proxy": 0.05276373147340889,
+      "luma_span": 0.6290807843137254
+    },
+    {
+      "seconds": 13.021,
+      "mean_luma": 0.510683440209695,
+      "dark_fraction": 0.20381944444444444,
+      "bright_fraction": 0.015190972222222222,
+      "mean_saturation": 0.4894629182890911,
+      "warm_fraction": 0.7004861111111111,
+      "low_saturation_fraction": 0.10201388888888889,
+      "edge_proxy": 0.05009590235396687,
+      "luma_span": 0.5886964705882354
+    },
+    {
+      "seconds": 15.025,
+      "mean_luma": 0.33741542751906317,
+      "dark_fraction": 0.26739583333333333,
+      "bright_fraction": 0.04392361111111111,
+      "mean_saturation": 0.45594384123122944,
+      "warm_fraction": 0.47758680555555555,
+      "low_saturation_fraction": 0.2,
+      "edge_proxy": 0.05657367044463819,
+      "luma_span": 0.6603709803921569
+    },
+    {
+      "seconds": 17.028,
+      "mean_luma": 0.20552952485021786,
+      "dark_fraction": 0.6199479166666667,
+      "bright_fraction": 0.0034375,
+      "mean_saturation": 0.1688009269057735,
+      "warm_fraction": 0.028871527777777777,
+      "low_saturation_fraction": 0.7185590277777778,
+      "edge_proxy": 0.032432432432432434,
+      "luma_span": 0.3236972549019608
+    },
+    {
+      "seconds": 19.031,
+      "mean_luma": 0.34512445268246184,
+      "dark_fraction": 0.37897569444444446,
+      "bright_fraction": 0.028784722222222222,
+      "mean_saturation": 0.3525054419603299,
+      "warm_fraction": 0.36668402777777775,
+      "low_saturation_fraction": 0.37798611111111113,
+      "edge_proxy": 0.07247602441150829,
+      "luma_span": 0.6498980392156862
+    }
+  ],
+  "limitations": "Approximate RGB luma/edge/saturation proxies on resized active frames. Edge proxy is not ink quality; warm fraction is subject-dependent; not an aesthetic score or comparison of identity. Crop packaging explicitly.",
+  "source": "User-supplied sports montage; ten mid-interval frames; active picture cropped approximately y=0.342 to 0.658 of source; excludes vertical recording bars; small overlay text remains."
+}

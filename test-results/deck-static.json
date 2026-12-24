@@ -1,0 +1,9 @@
+{
+  "pass": true,
+  "issues": [],
+  "kind": "deck",
+  "slides": 3,
+  "images": 1,
+  "tabs": 0,
+  "note": "Static checks only; browser rendering/interactions not verified."
+}

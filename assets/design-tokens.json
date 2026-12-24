@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "typography": {"display":"Impact, 'Arial Narrow', 'Noto Sans TC', sans-serif","body":"Arial, 'Noto Sans TC', sans-serif","mono":"ui-monospace, Consolas, monospace"},
+  "spacing_px":[4,8,12,16,24,32,48,64,96],
+  "border_px":{"hairline":1,"normal":2,"hero":3},
+  "radius_px":{"none":0,"small":3,"control":6},
+  "variants":{
+    "arena-noir":{"canvas":"#171a1c","surface":"#262b2e","text":"#fff4df","muted":"#c7c2b7","ink":"#101214","accent":"#f4b64b","on_accent":"#16181a","secondary":"#8bb2c8","line":"#788388","shadow":"#070809"},
+    "pulp-kinetic":{"canvas":"#f4dfb4","surface":"#fff2d6","text":"#222125","muted":"#514d45","ink":"#19191a","accent":"#a7351d","on_accent":"#ffffff","secondary":"#275878","line":"#5b5146","shadow":"#292624"},
+    "grounded-daylight":{"canvas":"#f6f2e7","surface":"#fffdf8","text":"#252c2d","muted":"#555b58","ink":"#293033","accent":"#a24821","on_accent":"#ffffff","secondary":"#285c75","line":"#626e70","shadow":"#333b3b"}
+  }
+}
